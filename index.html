@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0F172A">
+  <meta name="description" content="الموقع الرسمي لتحميل تطبيق أدويتي من DF DJAAFRI. نظم أدويتك وتنبيهاتك ومواعيدك الصحية في مكان واحد.">
+  <title>أدويتي | صحتك تهمنا</title>
+  <style>
+    :root{--blue:#1E3A8A;--navy:#0F172A;--cyan:#67E8F9;--muted:#B8C7DF}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Tahoma,Arial,sans-serif;background:radial-gradient(ellipse at 50% -10%,#244b9a 0%,#14264d 35%,var(--navy) 75%);color:#f8fbff;min-height:100vh}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1080px,92%);margin:auto}
+    header{display:flex;align-items:center;justify-content:space-between;padding:25px 0}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:21px}
+    .brandmark{width:44px;height:44px;border-radius:12px;background:#0F172A;display:grid;place-items:center;overflow:hidden}
+    .brandmark img{width:100%;height:100%;object-fit:contain;border-radius:12px}
+    .tag{border:1px solid #ffffff28;background:#ffffff0d;border-radius:30px;padding:9px 15px;color:#dbeafe;font-size:13px}
+    .hero{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding:55px 0 65px}
+    .eyebrow{color:var(--cyan);font-size:14px;font-weight:bold;letter-spacing:.4px}
+    h1{font-size:clamp(42px,7vw,72px);line-height:1.2;margin:15px 0 8px}
+    .slogan{font-size:clamp(20px,3vw,27px);font-weight:bold;color:#c8e8ff;margin:0 0 17px}
+    .desc{color:var(--muted);font-size:17px;line-height:2;max-width:570px}
+    .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}
+    .download{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:linear-gradient(135deg,#8be9f7,#42b9e5);color:#08203f;padding:16px 25px;border-radius:15px;font-weight:800;box-shadow:0 12px 35px #35b9e54a;transition:.2s}
+    .download:hover{transform:translateY(-3px);filter:brightness(1.06)}
+    .download svg{width:21px}
+    .note{font-size:12px;color:#a9bad4;margin-top:12px}
+    .visual{display:grid;place-items:center;min-height:330px;position:relative}
+    .glow{position:absolute;width:270px;height:270px;border-radius:50%;background:#2b9bc9;filter:blur(90px);opacity:.25}
+    .appicon{position:relative;width:220px;height:220px;border-radius:54px;background:linear-gradient(145deg,#effaff,#9bdff3 48%,#1e3a8a);display:grid;place-items:center;box-shadow:0 28px 70px #0008,inset 0 2px 5px #fff9}
+    .appicon{background:transparent;box-shadow:none;border-radius:0;width:min(100%,340px);height:340px;overflow:visible}.appicon img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 18px 24px #0007)}
+    .orbit{position:absolute;border:1px solid #9beaff38;border-radius:50%;width:310px;height:310px}
+    .features{padding:32px 0 75px}
+    .section-title{text-align:center;font-size:28px;margin:0 0 10px}
+    .section-sub{text-align:center;color:var(--muted);margin:0 0 28px;line-height:1.8}
+    .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
+    .feature{background:linear-gradient(145deg,#ffffff12,#ffffff07);border:1px solid #ffffff16;border-radius:20px;padding:23px 17px;min-height:150px}
+    .ico{width:43px;height:43px;border-radius:13px;background:#67e8f91c;color:var(--cyan);display:grid;place-items:center;margin-bottom:16px}
+    .ico svg{width:23px}
+    .feature h3{font-size:16px;margin:0 0 8px}
+    .feature p{font-size:13px;line-height:1.8;color:var(--muted);margin:0}
+    .bottom{margin:0 auto 55px;padding:28px;border:1px solid #ffffff20;border-radius:23px;background:linear-gradient(120deg,#1e3a8a88,#ffffff08);text-align:center}
+    .bottom h2{margin:0 0 10px;font-size:24px}
+    .bottom p{color:var(--muted);line-height:1.8;margin:0 0 20px}
+    footer{border-top:1px solid #ffffff17;padding:24px 0 30px;text-align:center;color:#9eafc9;font-size:12px;line-height:2}
+    footer strong{color:#e6f5ff;letter-spacing:1px}
+    @media(max-width:760px){.hero{grid-template-columns:1fr;text-align:center;padding:35px 0 45px;gap:12px}.desc{margin:auto}.actions{justify-content:center}.visual{min-height:270px;grid-row:1}.appicon{width:min(100%,280px);height:280px;border-radius:0}.appicon img{width:100%;height:100%;object-fit:contain}.orbit{width:250px;height:250px}.grid{grid-template-columns:repeat(2,1fr)}header{padding:18px 0}}
+    @media(max-width:390px){.grid{grid-template-columns:1fr}.tag{font-size:11px}.brand{font-size:18px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="#">
+        <span class="brandmark" aria-hidden="true"><img src="assets/adwiyati-logo.png" alt=""></span>
+        <span>أدويتي</span>
+      </a>
+      <span class="tag">التطبيق الرسمي · Android</span>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <div class="eyebrow">رفيقك اليومي للعناية بصحتك</div>
+          <h1>أدويتي</h1>
+          <p class="slogan">صحتك تهمنا — فلتكن في الموعد</p>
+          <p class="desc">نظّم أدويتك وتنبيهاتك ومواعيدك الصحية في مكان واحد، واجعل متابعة روتينك الصحي أكثر سهولة ووضوحاً.</p>
+          <div class="actions">
+            <a class="download" href="downloads/Adwiyati.apk" download>
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 18.5v2h16v-2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              تحميل التطبيق APK
+            </a>
+          </div>
+          <div class="note">ملف التثبيت لأجهزة Android · قد يطلب هاتفك السماح بالتثبيت من هذا المصدر.</div>
+        </div>
+        <div class="visual" aria-label="رمز تطبيق أدويتي">
+          <div class="glow"></div><div class="orbit"></div>
+          <div class="appicon"><img src="assets/adwiyati-logo.png" alt="شعار تطبيق أدويتي"></div>
+        </div>
+      </section>
+
+      <section class="features">
+        <h2 class="section-title">كل ما تحتاجه لتنظيم صحتك</h2>
+        <p class="section-sub">واجهة واحدة تساعدك على متابعة تفاصيلك الصحية اليومية.</p>
+        <div class="grid">
+          <article class="feature"><div class="ico"><svg viewBox="0 0 24 24" fill="none"><path d="M8 4.5a4.5 4.5 0 0 0 0 9h8a4.5 4.5 0 0 0 0-9H8Z" stroke="currentColor" stroke-width="2"/><path d="M12 4.5v9" stroke="currentColor" stroke-width="2"/></svg></div><h3>إدارة الأدوية</h3><p>تنظيم قائمة أدويتك ومعلوماتها.</p></article>
+          <article class="feature"><div class="ico"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="13" r="8" stroke="currentColor" stroke-width="2"/><path d="M12 8v5l3 2M9 2h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div><h3>تنبيهات الدواء</h3><p>تذكيرات تساعدك على الالتزام بمواعيدك.</p></article>
+          <article class="feature"><div class="ico"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="16" rx="2" stroke="currentColor" stroke-width="2"/><path d="M7 3v4m10-4v4M3 10h18" stroke="currentColor" stroke-width="2"/></svg></div><h3>المواعيد الطبية</h3><p>متابعة مواعيدك وتواريخ زياراتك.</p></article>
+          <article class="feature"><div class="ico"><svg viewBox="0 0 24 24" fill="none"><path d="M3 12h4l3-8 4 16 3-8h4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3>القياسات الصحية</h3><p>تسجيل ومراجعة القياسات الصحية.</p></article>
+        </div>
+      </section>
+
+      <section class="bottom">
+        <h2>ابدأ مع أدويتي اليوم</h2>
+        <p>حمّل التطبيق على هاتف Android وابدأ بتنظيم أدويتك ومواعيدك.</p>
+        <a class="download" href="downloads/Adwiyati.apk" download>تحميل التطبيق الآن</a>
+      </section>
+    </main>
+
+    <footer>
+      <div>© <span id="year"></span> جميع الحقوق محفوظة</div>
+      <strong>DF DJAAFRI</strong>
+      <div>أدويتي · صحتك تهمنا</div>
+    </footer>
+  </div>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
